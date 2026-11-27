@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f8f7">
+  <meta name="description" content="An educational diabetes screening estimate powered by a machine learning model.">
+  <title>Diabetes Prediction System</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Diabetes Prediction System home"><span class="brand-mark">+</span><span>Diabetes<span class="brand-light">Care</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a class="active" href="/">Home</a><a href="/predict-page">Prediction</a><a href="/about">About</a></nav>
+    <a class="button button-small" href="/predict-page">Check your risk <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-dot"></span> EDUCATIONAL HEALTH TOOL</span>
+        <h1>A little insight can make a <span>big difference.</span></h1>
+        <p class="lead">Explore an educational diabetes screening estimate using a few health measurements. Submitted measurements and results are saved in the project’s Supabase database.</p>
+        <div class="hero-actions"><a class="button" href="/predict-page">Check your diabetes risk <span aria-hidden="true">→</span></a><a class="text-link" href="/about">How it works <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span class="note-icon">i</span><span>For learning and awareness only. This tool cannot diagnose diabetes.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a health report and heart icon" role="img">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="report-card"><div class="report-top"><span class="report-label">YOUR HEALTH SNAPSHOT</span><span class="report-menu">•••</span></div><div class="pulse-icon">♡</div><div class="report-title">Small steps, clearer picture</div><div class="report-subtitle">Your measurements help create an estimate.</div><div class="chart"><span style="height:36%"></span><span style="height:52%"></span><span style="height:43%"></span><span style="height:70%"></span><span style="height:57%"></span><span style="height:84%"></span><span style="height:68%"></span><span style="height:96%"></span></div><div class="chart-labels"><span>INPUT</span><span>MODEL</span><span>ESTIMATE</span></div></div>
+        <div class="floating-card"><span class="floating-icon">✓</span><span><strong>Saved to Supabase</strong><small>No account needed</small></span></div>
+      </div>
+    </section>
+
+    <section class="feature-band"><div class="wrap feature-grid"><div><span class="feature-icon">01</span><div><h3>Enter your health details</h3><p>Provide the requested measurements, such as glucose, BMI, and age.</p></div></div><div><span class="feature-icon">02</span><div><h3>Receive a diabetes estimate</h3><p>The system reviews the information and returns a screening estimate.</p></div></div><div><span class="feature-icon">03</span><div><h3>Use the result as a starting point</h3><p>Understand the result and speak with a healthcare professional about concerns.</p></div></div></div></section>
+
+    <section class="intro-section wrap"><div><span class="eyebrow">ABOUT DIABETES</span><h2>Knowledge is a good place to start.</h2></div><div class="intro-text"><p>Diabetes affects how the body manages blood glucose. This project demonstrates how health information can be used to produce an educational estimate that may help users learn about diabetes screening.</p><a class="text-link" href="/about">Learn about diabetes and this project <span aria-hidden="true">→</span></a></div></section>
+    <section class="cta-strip wrap"><div><span class="eyebrow eyebrow-light">READY WHEN YOU ARE</span><h2>Want to explore a diabetes screening estimate?</h2><p>Enter the measurements and view your result.</p></div><a class="button button-white" href="/predict-page">Start a prediction <span aria-hidden="true">→</span></a></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/"><span class="brand-mark">+</span><span>Diabetes<span class="brand-light">Care</span></span></a><p>Student project · Educational use only</p><div><a href="/about">About</a><a href="/docs">API docs</a></div></div></footer>
+</body>
+</html>

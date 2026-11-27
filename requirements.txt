@@ -6,3 +6,8 @@ xgboost==3.4.1
 matplotlib==3.10.8
 joblib==1.5.3
 threadpoolctl==3.6.0
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.14.4
+supabase==2.34.1
+python-dotenv==1.2.4

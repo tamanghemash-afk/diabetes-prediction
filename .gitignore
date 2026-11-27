@@ -22,3 +22,8 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local SQLite data from earlier runs
+database/*.db
+database/*.db-shm
+database/*.db-wal

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f8f7">
+  <title>Check your risk · Diabetes Prediction System</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/" aria-label="Diabetes Prediction System home"><span class="brand-mark">+</span><span>Diabetes<span class="brand-light">Care</span></span></a><nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a class="active" href="/predict-page">Prediction</a><a href="/about">About</a></nav><a class="button button-small" href="/about">About the project <span aria-hidden="true">→</span></a></header>
+  <main class="page-main wrap">
+    <div class="page-heading"><span class="eyebrow">YOUR ESTIMATE</span><h1>Let’s create your health snapshot.</h1><p>Enter the eight values below. The existing project model will return its predicted class and positive-class score.</p></div>
+    <div class="prediction-layout">
+      <form id="prediction-form" class="form-card" novalidate>
+        <div class="form-card-heading"><div><span class="eyebrow">PATIENT MEASUREMENTS</span><h2>Your information</h2></div><span class="required-note">* Required</span></div>
+        <div class="field-grid">
+          <label class="field" for="Pregnancies"><span>Pregnancies <b>*</b></span><input id="Pregnancies" name="Pregnancies" type="number" min="0" step="1" placeholder="e.g. 2" required><small>Number of times pregnant</small></label>
+          <label class="field" for="Glucose"><span>Glucose <b>*</b></span><input id="Glucose" name="Glucose" type="number" min="0" step="any" placeholder="e.g. 120" required><small>Plasma glucose measurement</small></label>
+          <label class="field" for="BloodPressure"><span>Blood pressure <b>*</b></span><input id="BloodPressure" name="BloodPressure" type="number" min="0" step="any" placeholder="e.g. 70" required><small>Diastolic blood pressure</small></label>
+          <label class="field" for="SkinThickness"><span>Skin thickness <b>*</b></span><input id="SkinThickness" name="SkinThickness" type="number" min="0" step="any" placeholder="e.g. 25" required><small>Triceps skin fold measurement</small></label>
+          <label class="field" for="Insulin"><span>Insulin <b>*</b></span><input id="Insulin" name="Insulin" type="number" min="0" step="any" placeholder="e.g. 80" required><small>2-hour serum insulin</small></label>
+          <label class="field" for="BMI"><span>BMI <b>*</b></span><input id="BMI" name="BMI" type="number" min="0" step="any" placeholder="e.g. 28.5" required><small>Body mass index</small></label>
+          <label class="field" for="DiabetesPedigreeFunction"><span>Diabetes pedigree function <b>*</b></span><input id="DiabetesPedigreeFunction" name="DiabetesPedigreeFunction" type="number" min="0.000001" step="any" placeholder="e.g. 0.4" required><small>Family history measure used in the dataset</small></label>
+          <label class="field" for="Age"><span>Age <b>*</b></span><input id="Age" name="Age" type="number" min="21" step="1" placeholder="e.g. 35" required><small>Whole years; this dataset supports ages 21+</small></label>
+        </div>
+        <p class="form-hint"><span class="note-icon">i</span> In this project’s dataset, zero is treated as unavailable for glucose, blood pressure, skin thickness, insulin, and BMI. Measurements and results are saved in Supabase; do not enter identifying information.</p>
+        <div id="form-error" class="form-message error-message" role="alert" hidden></div>
+        <div class="form-actions"><button id="predict-button" class="button" type="submit"><span class="button-label">Get my estimate</span><span class="button-arrow" aria-hidden="true">→</span><span class="spinner" aria-hidden="true" hidden></span></button><button id="reset-button" class="button button-quiet" type="reset">Reset form</button></div>
+      </form>
+
+      <aside class="result-column" aria-live="polite">
+        <section id="result-card" class="result-card result-empty"><span id="result-icon" class="result-icon">✳</span><span id="result-eyebrow" class="eyebrow">MODEL RESULT</span><h2 id="result-title">Your result will appear here</h2><p id="result-description">Complete the form and submit it to get an estimate from the trained model.</p><div id="score-wrap" class="score-wrap" hidden><div class="score-heading"><span>Positive-class score</span><strong id="score-value">—</strong></div><div class="score-track"><span id="score-bar"></span></div><small>This score is the model output, not a personal medical risk percentage.</small></div></section>
+        <div class="disclaimer-card"><span class="disclaimer-icon">i</span><div><strong>For education, not diagnosis</strong><p>This machine learning estimate cannot confirm or rule out diabetes. For health concerns, talk with a qualified healthcare professional.</p></div></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/"><span class="brand-mark">+</span><span>Diabetes<span class="brand-light">Care</span></span></a><p>Student project · Educational use only</p><div><a href="/about">About</a><a href="/docs">API docs</a></div></div></footer>
+</body>
+</html>
