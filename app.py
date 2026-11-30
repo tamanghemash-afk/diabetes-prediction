@@ -78,7 +78,7 @@ def about_page():
 @app.get("/health")
 def health():
     return {
-        "status": "ok" if model is not None and is_configured() else "unavailable",
+        "status": "ok" if model is not None else "unavailable",
         "model_loaded": model is not None,
         "supabase_configured": is_configured(),
     }
@@ -98,16 +98,15 @@ def predict(patient: PatientInput):
     except Exception as e:
         raise HTTPException(status_code=500, detail="The model could not process this prediction.") from e
     label = "Diabetic" if prediction == 1 else "Non-Diabetic"
+    record_id = None
     try:
         saved_record = save_prediction(patient.model_dump(), prediction, label, probability)
-    except RuntimeError as e:
-        raise HTTPException(status_code=503, detail=str(e)) from e
-    except Exception as e:
-        logger.exception("Could not save prediction to Supabase")
-        raise HTTPException(status_code=502, detail="Prediction was made but could not be saved to Supabase.") from e
+        record_id = saved_record["id"]
+    except Exception:
+        logger.warning("Could not save prediction to Supabase", exc_info=True)
     return {
         "success": True,
-        "record_id": saved_record["id"],
+        "record_id": record_id,
         "prediction": prediction,
         "label": label,
         "probability": round(probability, 4),

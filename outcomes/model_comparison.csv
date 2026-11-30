@@ -1,6 +1,0 @@
-Model,CV roc_auc,CV recall,CV precision,CV f1,Parameters
-Logistic Regression,0.8449944629014396,0.7198228128460686,0.6514775772491113,0.682340495670685,"{'model__C': 0.1, 'model__class_weight': 'balanced'}"
-Random Forest,0.8391957364341085,0.7382059800664452,0.6466705516705517,0.6883289392311948,"{'model__class_weight': 'balanced', 'model__max_depth': 4, 'model__min_samples_leaf': 2}"
-SVM,0.837141472868217,0.7616832779623477,0.6371952416097366,0.6901634795182808,"{'model__C': 1.0, 'model__class_weight': 'balanced'}"
-KNN,0.8336620985603543,0.5190476190476191,0.7111276901004304,0.5940260306667111,"{'model__n_neighbors': 21, 'model__weights': 'distance'}"
-XGBoost,0.833340946843854,0.7614617940199336,0.6071498605804566,0.6748395086387695,"{'model__learning_rate': 0.03, 'model__max_depth': 2, 'model__scale_pos_weight': 2}"
